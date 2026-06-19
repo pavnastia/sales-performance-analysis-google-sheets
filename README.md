@@ -88,6 +88,3 @@ The analysis supports:
 * geographic analysis;
 * identification of purchasing patterns;
 * comparison of existing and new customers.
-
-\
-* Analyze customer retention and repeat purchases
